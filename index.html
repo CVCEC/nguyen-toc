@@ -234,7 +234,7 @@ nav.toc{display:flex}nav.toc .wrap{flex:1;min-width:0}
 <p class="am">Văn tiến sĩ, võ tướng quân, triều đình hiển hoạn<br>Quốc trung thần, gia hiếu tử, thiên hạ hoàn nhân</p></div>
 <div class="ve ve-p"><p class="dich">Văn thì đỗ tiến sĩ, võ thì làm tướng quân, ở triều là bậc quan hiển đạt.</p><div class="doi" lang="zh-Hant">文進士武將軍朝廷顯宦</div></div>
 </div><div class="wrap" style="padding-bottom:26px"><div class="hero-n"><a href="#sac-phong"><b>20</b>đạo sắc phong, có dịch nghĩa</a><a href="#kho"><b id="nobj"></b>mục tư liệu ảnh</a><a href="#chep-tay"><b id="npg"></b>trang sách chép tay</a><a href="#kho"><b>3</b>bộ sách chữ Hán in cổ (496 ảnh)</a><a href="#dong-gop"><b>＋</b>Góp tư liệu bổ sung</a></div></div></header>
-<nav class="toc" aria-label="Mục lục"><div class="wrap">
+<style>nav.toc .wrap{flex-wrap:wrap;overflow:visible;justify-content:center;row-gap:6px;max-width:980px}nav.toc a{font-size:15px;padding:8px 13px}#lenmuc{display:none}@media(max-width:700px){nav.toc{position:static;flex-direction:column;align-items:stretch}nav.toc .wrap{display:grid;grid-template-columns:1fr 1fr;gap:6px;width:100%;box-sizing:border-box;padding:10px}nav.toc a{white-space:normal;display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;font-size:16px;border:1px solid #6a6255}#lenmuc.hien{display:block;position:fixed;right:12px;bottom:14px;z-index:20;background:var(--seal);color:#fff;border:0;border-radius:999px;padding:12px 18px;font:700 16px Roboto,sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.35)}}</style><nav class="toc" aria-label="Mục lục"><div class="wrap">
 <a href="#vinh-quang">Vinh quang</a><a href="#so-luoc">Giới thiệu dòng họ</a><a href="#sac-phong">Sắc phong</a><a href="#kho">Kho thư viện</a><a href="#chep-tay">Sách chép tay</a><a href="#dai-khoa">Đại khoa</a><a href="#gia-dinh">Ảnh &amp; video</a><a href="#bao-chi">Báo chí & nghiên cứu</a><a href="#dong-gop">Đóng góp</a><a href="#tu-dien">Từ điển Hán Nôm</a><a href="#nguon">Nguồn</a>
 </div><span class="lsw" role="group" aria-label="Ngôn ngữ / Language"><button type="button" data-l="vi" lang="vi">VI</button><button type="button" data-l="en" lang="en">EN</button></span>
 </nav>
@@ -519,5 +519,5 @@ const mo=new MutationObserver(()=>{mo.disconnect();run(document.body);watch();})
 const watch=()=>mo.observe(document.body,{childList:true,subtree:true});
 run(document.body);watch();})();
 </script>
-<style>html:not([lang=en]) .ve .dich{display:none}</style></body>
+<style>html:not([lang=en]) .ve .dich{display:none}</style><button type="button" id="lenmuc">▲ Chọn mục</button><script>(function(){var b=document.getElementById("lenmuc"),n=document.querySelector("nav.toc");if(/lang=en/.test(location.search)||document.documentElement.lang=="en")b.textContent="▲ Menu";addEventListener("scroll",function(){b.classList.toggle("hien",n.getBoundingClientRect().bottom<0)},{passive:true});b.addEventListener("click",function(){n.scrollIntoView({behavior:"smooth"})})})()</script></body>
 </html>
